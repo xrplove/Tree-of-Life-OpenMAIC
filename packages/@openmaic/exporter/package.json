@@ -47,7 +47,7 @@
     "es-module-lexer": "^2.0.0",
     "jszip": "^3.10.1",
     "parse-srcset": "^1.0.2",
-    "parse5": "^8.0.1",
+    "parse5": "^8.1.1",
     "postcss": "^8.5.15",
     "postcss-value-parser": "^4.2.0",
     "svg-arc-to-cubic-bezier": "^3.2.0",
